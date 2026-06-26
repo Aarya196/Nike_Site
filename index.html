@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A luxury sneaker launch experience with scroll-driven frame animation."
+    />
+    <title>Aura-01 Sneaker Experience</title>
+    <link rel="stylesheet" href="./style/style.css" />
+  </head>
+  <body>
+    <div class="loader" data-loader>
+      <div class="loader__mark">AURA</div>
+      <div class="loader__bar" aria-hidden="true"><span data-loader-bar></span></div>
+      <p data-loader-copy>Preparing frame sequence</p>
+    </div>
+
+    <div class="cursor" data-cursor aria-hidden="true"></div>
+
+    <header class="nav" data-navbar>
+      <a class="nav__logo" href="#home" aria-label="Aura home">
+        <img src="./images/logo.svg" alt="" />
+        <span>Aura-01</span>
+      </a>
+      <nav class="nav__links" data-nav-menu aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#collection">Collection</a>
+        <a href="#technology">Technology</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#specifications">Specifications</a>
+        <a href="#experience">Experience</a>
+        <a class="nav__buy" href="#buy">Buy Now</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-button" type="button" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m16.5 16.5 4 4"></path>
+          </svg>
+        </button>
+        <button class="icon-button" type="button" aria-label="Cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6.5 8h12l-1.2 10H7.7L6.5 8Z"></path>
+            <path d="M9 8a3 3 0 0 1 6 0"></path>
+          </svg>
+        </button>
+        <button class="icon-button nav__toggle" type="button" data-nav-toggle aria-label="Open menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero-sequence" data-sequence-section>
+        <div class="hero-sticky">
+          <canvas
+            class="sequence-canvas"
+            data-sequence-canvas
+            width="1280"
+            height="720"
+            aria-label="Animated exploded sneaker sequence"
+          ></canvas>
+          <div class="hero-light" aria-hidden="true"></div>
+          <div class="hero-copy" data-hero-copy>
+            <p class="eyebrow">Limited launch system</p>
+            <h1>Aura-01</h1>
+            <p>
+              A sculpted sneaker experience built from motion, layered materials,
+              and precision details.
+            </p>
+            <div class="hero-actions">
+              <a class="button button--dark" href="#buy" data-magnetic>Reserve</a>
+              <a class="button button--light" href="#experience" data-magnetic>Explore</a>
+            </div>
+          </div>
+          <div class="hero-meta" aria-hidden="true">
+            <span>240 frames</span>
+            <span>Scroll to assemble</span>
+          </div>
+          <a class="scroll-cue" href="#collection" aria-label="Scroll to collection">
+            <span></span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section intro" id="collection">
+        <div class="section__inner intro__grid">
+          <div class="intro__copy reveal">
+            <p class="eyebrow">Product introduction</p>
+            <h2>Every layer is visible before the first step.</h2>
+          </div>
+          <p class="intro__text reveal">
+            Aura-01 treats the sneaker like a piece of engineered furniture: soft
+            touch surfaces, vivid color blocking, and a floating stacked sole
+            system that reads from every angle.
+          </p>
+          <div class="image-panel image-panel--wide reveal">
+            <img src="./ezgif-307bda620992d0a4-jpg/ezgif-frame-060.jpg" alt="Aura-01 sneaker side profile" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section philosophy">
+        <div class="section__inner split">
+          <div class="split__media reveal">
+            <img src="./ezgif-307bda620992d0a4-jpg/ezgif-frame-126.jpg" alt="Aura-01 sneaker material details" />
+          </div>
+          <div class="split__copy reveal">
+            <p class="eyebrow">Design philosophy</p>
+            <h2>Balanced tension. Soft landing.</h2>
+            <p>
+              The silhouette pairs museum-clean geometry with athletic color.
+              Panels hover, overlap, and lock back into place as the story unfolds.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section materials" id="technology">
+        <div class="section__inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Materials</p>
+            <h2>Designed as a system.</h2>
+          </div>
+          <div class="material-grid">
+            <article class="material-card reveal" data-tilt>
+              <span>01</span>
+              <h3>Leather</h3>
+              <p>Structured overlays hold color and shape without adding visual weight.</p>
+            </article>
+            <article class="material-card reveal" data-tilt>
+              <span>02</span>
+              <h3>Foam</h3>
+              <p>A responsive midsole stack creates the floating stance.</p>
+            </article>
+            <article class="material-card reveal" data-tilt>
+              <span>03</span>
+              <h3>Rubber</h3>
+              <p>Segmented tread maps grip to the parts of the foot that work hardest.</p>
+            </article>
+            <article class="material-card reveal" data-tilt>
+              <span>04</span>
+              <h3>Engineering</h3>
+              <p>Each component resolves back into a tight, balanced performance profile.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section experience" id="experience">
+        <div class="section__inner experience__layout">
+          <div class="experience__copy reveal">
+            <p class="eyebrow">360 product experience</p>
+            <h2>Scroll control keeps the product in your hands.</h2>
+            <p>
+              The animation engine buffers the nearby sequence so the shoe moves
+              with your pace and settles naturally between story beats.
+            </p>
+          </div>
+          <div class="experience__frames reveal">
+            <img src="./ezgif-307bda620992d0a4-jpg/ezgif-frame-168.jpg" alt="Aura-01 three quarter view" />
+            <img src="./ezgif-307bda620992d0a4-jpg/ezgif-frame-198.jpg" alt="Aura-01 rear detail" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section exploded">
+        <div class="section__inner exploded__grid">
+          <div class="exploded__visual reveal">
+            <img src="./ezgif-307bda620992d0a4-jpg/ezgif-frame-001.jpg" alt="Exploded Aura-01 sneaker components" />
+            <button class="label-dot label-dot--one" type="button" aria-label="Lace architecture"></button>
+            <button class="label-dot label-dot--two" type="button" aria-label="Sole stack"></button>
+            <button class="label-dot label-dot--three" type="button" aria-label="Toe guard"></button>
+          </div>
+          <div class="exploded__copy reveal">
+            <p class="eyebrow">Exploded view</p>
+            <h2>Built from tension points.</h2>
+            <p>
+              Independent layers create visual depth while the underfoot structure
+              keeps the silhouette grounded and calm.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section specs" id="specifications">
+        <div class="section__inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Specifications</p>
+            <h2>Quiet numbers. Clear purpose.</h2>
+          </div>
+          <dl class="spec-grid reveal">
+            <div><dt>Drop</dt><dd>8 mm</dd></div>
+            <div><dt>Upper</dt><dd>Layered leather mesh</dd></div>
+            <div><dt>Midsole</dt><dd>Dual density foam</dd></div>
+            <div><dt>Outsole</dt><dd>Segmented rubber</dd></div>
+            <div><dt>Weight</dt><dd>342 g</dd></div>
+            <div><dt>Release</dt><dd>Edition 01</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section gallery" id="gallery">
+        <div class="section__inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Gallery</p>
+            <h2>Still frames with motion built in.</h2>
+          </div>
+          <div class="gallery-grid">
+            <figure class="gallery-item gallery-item--large reveal">
+              <img src="./ezgif-307bda620992d0a4-jpg/ezgif-frame-090.jpg" alt="Aura-01 lateral profile" />
+            </figure>
+            <figure class="gallery-item reveal">
+              <img src="./ezgif-307bda620992d0a4-jpg/ezgif-frame-150.jpg" alt="Aura-01 angled profile" />
+            </figure>
+            <figure class="gallery-item reveal">
+              <img src="./ezgif-307bda620992d0a4-jpg/ezgif-frame-220.jpg" alt="Aura-01 sole view" />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section lifestyle">
+        <div class="section__inner lifestyle__layout">
+          <div class="lifestyle__copy reveal">
+            <p class="eyebrow">Lifestyle</p>
+            <h2>Made for clean rooms, fast streets, and long looks.</h2>
+          </div>
+          <div class="lifestyle__image reveal">
+            <img src="./ezgif-307bda620992d0a4-jpg/ezgif-frame-240.jpg" alt="Aura-01 final assembled sneaker" />
+          </div>
+        </div>
+      </section>
+
+      <section class="final-cta" id="buy">
+        <div class="final-cta__inner reveal">
+          <p class="eyebrow">Final allocation</p>
+          <h2>Aura-01 arrives in small numbers.</h2>
+          <a class="button button--dark" href="#" data-magnetic>Reserve Edition 01</a>
+        </div>
+        <footer>
+          <span>Aura Studio</span>
+          <span>Original launch concept</span>
+        </footer>
+      </section>
+    </main>
+
+    <script type="module" src="./animations/animation.js"></script>
+  </body>
+</html>
